@@ -1,0 +1,20 @@
+[
+  {
+    "id": "job-1",
+    "compute_units": 500,
+    "deadline": 18,
+    "flexibility": 0.7
+  },
+  {
+    "id": "job-2",
+    "compute_units": 200,
+    "deadline": null,
+    "flexibility": 1.0
+  },
+  {
+    "id": "job-3",
+    "compute_units": 800,
+    "deadline": 22,
+    "flexibility": 0.3
+  }
+]

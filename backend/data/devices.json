@@ -1,0 +1,26 @@
+[
+  {
+    "id": "device-1",
+    "name": "AMD Ryzen Edge Server",
+    "performance_score": 100,
+    "power_kw": 0.5,
+    "embodied_carbon_kg": 150,
+    "expected_lifetime_jobs": 10000
+  },
+  {
+    "id": "device-2",
+    "name": "Legacy Intel Server",
+    "performance_score": 60,
+    "power_kw": 1.2,
+    "embodied_carbon_kg": 300,
+    "expected_lifetime_jobs": 5000
+  },
+  {
+    "id": "device-3",
+    "name": "Efficient ARM Node",
+    "performance_score": 80,
+    "power_kw": 0.3,
+    "embodied_carbon_kg": 80,
+    "expected_lifetime_jobs": 8000
+  }
+]

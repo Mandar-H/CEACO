@@ -1,0 +1,19 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment & secrets (never commit)
+.env
+.env.*
+.env.local
+.env.production
+.envrc
+*.env
+
+# API keys, credentials
+credentials.json
+secrets.json
+*.pem
+config.local.*
